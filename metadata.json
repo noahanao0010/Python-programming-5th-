@@ -1,0 +1,6 @@
+{
+  "name": "Python Learning Studio",
+  "description": "BCA-IT University Exam Preparation Platform with interactive flowcharts, live Python lab, 2/3/5/10-mark exam answers, voice narration, and mock tests across all 4 modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
